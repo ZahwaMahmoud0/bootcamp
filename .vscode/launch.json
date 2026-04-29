@@ -1,0 +1,12 @@
+{
+   "version": "0.2.0",
+   "configurations": [
+      {
+         "name": "⚡ Flutter Auto Run (Pixel 4)",
+         "type": "dart",
+         "request": "launch",
+         "program": "lib/main.dart",
+         "preLaunchTask": "Start Emulator + Run Flutter"
+      }
+   ]
+}

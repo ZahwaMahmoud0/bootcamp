@@ -1,0 +1,26 @@
+{
+   "version": "2.0.0",
+   "tasks": [
+      {
+         "label": "Start Emulator",
+         "type": "shell",
+         "command": "C:\\Users\\Zahwa\\AppData\\Local\\Android\\Sdk\\emulator\\emulator.exe -avd Pixel_4 -gpu swiftshader_indirect -wipe-data -no-snapshot -no-boot-anim",
+         "problemMatcher": []
+      },
+      {
+         "label": "Run Flutter App",
+         "type": "shell",
+         "command": "flutter run",
+         "problemMatcher": []
+      },
+      {
+         "label": "Start Emulator + Run Flutter",
+         "type": "shell",
+         "dependsOrder": "sequence",
+         "dependsOn": [
+            "Start Emulator",
+            "Run Flutter App"
+         ]
+      }
+   ]
+}

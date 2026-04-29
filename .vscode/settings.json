@@ -1,0 +1,15 @@
+{
+   "files.autoSave": "afterDelay",
+   "files.autoSaveDelay": 800,
+   "editor.minimap.enabled": false,
+   "editor.renderWhitespace": "none",
+   "files.trimTrailingWhitespace": true,
+   "dart.flutterSdkPath": "C:\\src\\flutter",
+   "dart.runPubGetOnPubspecChanges": true,
+   "terminal.integrated.defaultProfile.windows": "Command Prompt",
+   "json.schemas": [],
+   "debug.enableStatusBarColor": false,
+   "dart.hotReloadOnSave": true,
+   "dart.hotRestartOnSave": false,
+   "cmake.sourceDirectory": "C:/Users/Zahwa/Desktop/Ieee/Bootcamp/flutter_application_1/windows/flutter"
+}
